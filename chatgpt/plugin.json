@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lull",
+  "version": "1.0.0",
+  "description": "Plan your week, find time, and make room in your Google calendars with Lull, a calm calendar. Rearrangements are drafted as plans you review in Lull, and guests are never emailed.",
+  "author": { "name": "Lull", "url": "https://lull.now" },
+  "homepage": "https://lull.now/connect/chatgpt",
+  "license": "MIT",
+  "keywords": ["calendar", "scheduling", "google-calendar", "time", "focus"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Lull",
+        "shortDescription": "Plan your week, calmly",
+        "longDescription": "Lull is a calm calendar for Google Calendar. Ask what your week looks like, find a good hour for something, or make room for focus time. Lull reads your calendars, books one event at a time, and drafts bigger rearrangements as a plan you review and apply in Lull. It never emails your guests or invites anyone. You need a free Lull account.",
+        "developerName": "Lull",
+        "category": "Productivity",
+        "capabilities": [
+          "Read your Lull calendars",
+          "Find free time across your calendars",
+          "Add, change, move or delete one event at a time",
+          "Answer invitations",
+          "Draft rearrangements as plans you review in Lull"
+        ],
+        "websiteURL": "https://lull.now",
+        "supportURL": "https://lull.now/connect/chatgpt",
+        "privacyPolicyURL": "https://lull.now/privacy",
+        "termsOfServiceURL": "https://lull.now/terms",
+        "defaultPrompt": [
+          "What does my week look like?",
+          "Find an hour for deep work on Thursday",
+          "Make room for a two-hour focus block tomorrow morning"
+        ],
+        "brandColor": "#006776",
+        "brandColorDark": "#71c7d1",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/composer-icon.png"
+      }
+    }
+  }
+}
