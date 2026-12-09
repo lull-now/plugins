@@ -16,11 +16,10 @@ Plan your week, find time and make room in your calendars from ChatGPT, with
 OpenAI takes a ZIP upload. From the repository root, run:
 
 ```sh
-./scripts/zip-chatgpt.sh
+zip -r lull-chatgpt.zip chatgpt
 ```
 
-It writes `dist/lull-chatgpt.zip` with the skills copied in, since a ZIP can't
-hold the link.
+`zip` follows the `skills` link and copies the skill files into the ZIP.
 
 ## Use it
 

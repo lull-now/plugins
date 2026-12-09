@@ -7,7 +7,7 @@ the app how to plan your week, find time and make room.
 | Folder | For | How it is published |
 | - | - | - |
 | [`claude/`](claude) | Claude (claude.ai, Cowork, Claude Code) | Claude's plugin directory reads this folder |
-| [`chatgpt/`](chatgpt) | ChatGPT | Uploaded to OpenAI as a ZIP from `scripts/zip-chatgpt.sh` |
+| [`chatgpt/`](chatgpt) | ChatGPT | Uploaded to OpenAI as a ZIP of this folder |
 
 Both plugins share one set of skills: they live in `claude/skills`, and
 `chatgpt/skills` links to them. Edit them once there.
