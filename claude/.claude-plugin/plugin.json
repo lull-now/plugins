@@ -1,0 +1,20 @@
+{
+  "name": "lull",
+  "displayName": "Lull",
+  "version": "1.0.0",
+  "description": "Plan your week, find time, and make room in your Google calendars with Lull, a calm calendar. Rearrangements are drafted as plans you review in Lull, and guests are never emailed.",
+  "author": {
+    "name": "Lull",
+    "url": "https://lull.now"
+  },
+  "homepage": "https://lull.now/connect/claude",
+  "license": "MIT",
+  "keywords": [
+    "calendar",
+    "scheduling",
+    "google-calendar",
+    "time",
+    "focus"
+  ],
+  "privacyPolicyUrl": "https://lull.now/privacy"
+}

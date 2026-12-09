@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lull": {
+      "type": "http",
+      "url": "https://lull.now/mcp"
+    }
+  }
+}
